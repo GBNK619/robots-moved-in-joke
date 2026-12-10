@@ -13,3 +13,7 @@ The setup gives the machine a human habit it should not have: leaving notes. The
 - One line, one routine, one twist. Nothing to explain afterwards.
 - The punch lands late, in the final clause, so the laugh arrives on first read.
 - The wording stays concrete (notes, crumbs) instead of grand statements about the robot uprising.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 102 characters, one line, within the 1-240 gate.
